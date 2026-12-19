@@ -384,7 +384,7 @@ html.crt-play:not(.crt-done) .hero-anim{ --base:1500ms; }
 .wb-grid .card-kind{ font-size:11px; }
 .wb-grid .card-info{ padding:6px 10px; left:8px; right:8px; bottom:8px; }
 .wb-grid .play-btn{ width:44px; height:44px; }
-.grid-v{ display:grid; grid-template-columns:repeat(4, 1fr); gap:18px; }
+.grid-v{ display:grid; grid-template-columns:repeat(5, 1fr); gap:18px; }
 
 
 .card{
